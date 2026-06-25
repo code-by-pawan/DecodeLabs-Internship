@@ -1,0 +1,383 @@
+--- PAGE 1 ---
+Full Stack Development
+Project 1
+Industrial Training Kit
+Batch:
+2026
+Powered by DecodeLabs
+
+--- PAGE 2 ---
+WELCOME TO THE TEAM!
+Step into the role of a Full Stack Developer at
+DecodeLabs Project 1 is your interface phase: The
+A
+4
+Responsive Layout: This track isn't about "fixed
+3
+3,
+dimensions"_it's about Adaptability. Before you
+connect
+complex backend databases, you must
+master the art of building flexible frontends using
+HTML, CSS, and JavaScript: By completing this
+milestone; you are proving you can craft user-
+friendly experiences that work seamlessly on any
+device through pure responsive logic. Let's build the
+digital entry
+of your application with absolute
+clarity:
+"Cotrmdt n"" =
+'oumcli $
+'mter"
+~drve haxr
+Mctkxt ua ,
+point
+
+--- PAGE 3 ---
+GUIDELINES:
+Qualification Criteria
+4
+3
+3,
+EARN YOUR BADGE
+Requirement: Complete project 1 to unlock
+other projects for next week.
+Standard: All
+projects must be verified for
+quality:
+Mandatory: Project 1 is the essential start for
+every intern:
+"Cotrmdt n"" =
+'oumcli $
+'mter"
+~drve haxr
+Mctkxt ua ,
+
+--- PAGE 4 ---
+PROJECT
+J:
+Responsive
+Frontend
+Interface
+Goal:
+Create
+a
+responsive
+frontend interface for &
+simple web application.
+Key Requirements:
+Use HTML, CSS, and basic
+JavaScript
+Responsive layout for
+different screen sizes
+Clean and user-friendly UI
+Key Skills:
+Frontend development,
+responsive design, UI
+basics
+
+--- PAGE 5 ---
+Infographic slide
+Digital Craftsmanship
+1O8Opx
+1930px
+Margin
+26p8
+Hero Section
+(360px)
+6
+Nav Container
+Project 1:
+(SOpx)
+The Responsive
+Main Content
+1
+Grid
+Architecture
+A Strategic Execution Framework
+for Full-Stack Interns
+Side Panel
+Icon
+Placehoider
+Rtarotan
+24px
+Icon
+Placeholoer
+Footer Container
+Button Component
+Footer Container
+2apx
+Margin ZOpx
+TO6Opx
+I9Z0p*
+DecodeLabs Internship Program
+DecodeLabs
+Kaaerota Ginnsmolos
+Build
+Future
+the
+Km
+n
+cultdo [
+Doln
+HinoeAuus
+Ronmt
+Luuo =
+Ncro
+Content =
+Crld
+Mao N
+~Loreot =
+Inaun
+De
+'Mnsduk
+3"7
+0vun {Ur
+Loron
+Itto
+Duc =
+"5tl
+3o*
+0s#nnt
+Ce
+
+--- PAGE 6 ---
+The Vision: Architecting for the Mobile
+Web
+
+The Standards
+Core Goal:
+Construct a digital
+Semantic Integrity:
+experience that honors
+Code for Al and
+the Mobile-First
+Accessibility
+paradigm.
+2025 UI/UX Compliance:
+The Philosophy:
+Warm, grounded
+The web is a dynamic,
+aesthetics
+inclusive information
+Universal Access:
+system:
+Strict WCAG adherence
+DecodeLabs
+
+--- PAGE 7 ---
+The Toolkit: Your Raw Materials
+82
+HTMLS: The Infrastructure
+CSS3: The Skin
+JavaScript: The Logic
+Semantic landmarks and
+Responsive styling using
+Basic state management
+structural meaning: Not just
+Grid, Flexbox, and
+and interactive functionality:
+divs, but the right element
+Container Queries:
+for the right job.
+The Mandate: No Frameworks:
+Master the fundamentals first;
+DecodeLabs
+
+--- PAGE 8 ---
+Pillar I: Strategy & The Blueprint
+Research (Soil Testing)
+Says
+8em
+Thinks
+Use Empathy Maps to uncover
+00
+M
+user
+pain points We do not guess;
+we research:
+Wireframing (The Plans)
+Low-Fidelity: Focus on hierarchy
+and flow.
+Does
+Feels
+The Golden Rule: If it doesn't work
+in grayscale, color won't fix it:
+Tools: Visily, Balsamiq, or Pen & Paper.
+Acte
+DecodeLabs
+
+--- PAGE 9 ---
+Pillar 2: Visual Design & 2025 Aesthetics
+Typography Pairings
+Mocha Mousse
+Headlines: Montserrat or Inter (Geometric)
+(Stability)
+Aa Bb Cc Dd GhijklmNopqrs TuvWxyz
+#ASQS6F
+THE FUTURE OF DIGITAL CRAFT
+InterAaBbCdGhijklmNoparsSTuvWxyz
+Ethereal Blue
+THE FUTURE OF DIGITAL CRAFT
+(Trust)
+Body: Roboto or Open Sans (Readable)
+#AOnAEO
+Aa Bb Cc Dd ChijklmNopqr's TuvWxyz
+Design is an iterative process that blends precision with empathy:
+Moonlit
+Aa Bb Sans abchijklmnopgrstuvwxyz
+Design is an iterative process that blends precision with empathy:
+(Refinement)
+#FZFOEA
+The Vibe: Shift from sterile tech to Warmth & Grounding:
+Constraint: Max 2 font families, 3 weights
+DecodeLabs
+Grey
+
+--- PAGE 10 ---
+Pillar 3: Implementation
+The Foundation
+Semantic HTMLS
+<header>
+The bedrock of accessibility and SEO.
+<nav>
+Landmark Elements
+<main>
+<header? & <nav>: Branding and
+Wayfinding
+<main>: The core narrative
+<article>
+<article>: Distributable content units
+<footer>: Terminal metadata
+It Matters:
+Proper semantics provide a Table of
+<footer>
+Contents for screen readers and Al:
+DecodeLabs
+Why
+
+--- PAGE 11 ---
+Pillar 3: Implementation
+The Framework
+CSS Grid (Macro Layouts)
+Header
+A whole page structure
+7
+a strict ZD floor-plan
+Flexbox (Micro Components)
+Button
+Nav Link 1
+Nav Link 2
+Nav Link 3
+Sidebar
+Main Content
+Mobile-First Strategy
+1. Start with a single column:
+Footer
+2.
+Use min-width media queries to expand.
+Tablet: 768pX
+Desktop: 1024px
+3. Leverage clamp() for fluid typography:
+DecodeLabs
+Logo
+
+--- PAGE 12 ---
+The Execution Roadmap
+Discovery
+Semantics
+Logic
+Audit
+Define 'How
+HTML
+State &
+LCPICLS &
+Might We'
+Landmarks
+Interactivity
+Accessibility
+sheader>
+ON
+<main>
+oIL
+GIC..
+1
+2
+3
+5
+6
+Discovery
+Wireframe
+Semantics
+Style
+Logic
+Audit
+Define "How
+Grayscale,
+HTML
+CSS Grid/Flex
+State &
+LCPICLS &
+Might We"
+mobile-first
+Landmarks
+& 2025 Palette
+Interactivity
+Accessibility
+DecodeLabs
+
+--- PAGE 13 ---
+You Are The
+Aickilect
+M6t0 Ita
+Geco
+You Are The Architect:
+Your code determines who has access to
+information and how the world experiences it:
+Next Steps:
+1. Open your IDE:
+2. Initialize the repository:
+3. Begin with the blueprint:
+DecodeLabs
+Project 1: Go Build:
+DecodeLabs
+Yo
+Corteni
+Gaicn
+
+--- PAGE 14 ---
+ConCLUSION
+The absolute best way to master Full Stack
+Development is through hands-on practice, not just
+theory. Don't just aim
+to complete these projects;
+take them
+one by
+one,
+experiment with unique
+solutions, and treat every responsive breakpoint as
+a
+learning opportunity.
+As you build these milestones
+at Decodelabs, you are
+creating
+a real-world
+portfolio that showcases your frontend craft and
+attention to detail to future employers. Your journey
+to
+becoming
+a
+professional developer begins right
+here, right
+now, with the very first line of code You
+write today.
+
+--- PAGE 15 ---
+THANK YOU
++91 89330 06408
+decodelabs tech@gmail.com
+WWW.decodelabs.tech
+GREATER LUCKNOW,
+9
+INDIA
+
